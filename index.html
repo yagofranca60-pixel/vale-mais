@@ -1,0 +1,45 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vale Mais | Comparador de preços</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <strong><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <rect width="36" height="36" rx="11" fill="#174639"/>
+        <path d="M8 15h20l-3 12H11zM12 15l5-8m7 8-4-8M16 19v4m4-4v4" fill="none" stroke="#cbf77c" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>Vale Mais</strong>
+      <button id="reset">↺ &nbsp; Restaurar exemplo</button>
+    </header>
+    <h1>Qual compensa mais?</h1>
+    <p>Compare o preço de duas embalagens pela mesma medida.</p>
+    <div class="tabs" role="group" aria-label="Tipo de medida">
+      <button aria-pressed="true">Peso</button>
+      <button aria-pressed="false">Volume</button>
+      <button aria-pressed="false">Unidades</button>
+    </div>
+    <div class="cards"></div>
+    <template>
+      <section>
+        <h2><span></span> Opção </h2>
+        <label>Preço da embalagem
+          <span class="field">R$ <input inputmode="decimal" placeholder="0,00" maxlength="12"></span>
+        </label>
+        <div class="row">
+          <label>Quantidade<input inputmode="decimal" placeholder="0" maxlength="12"></label>
+          <label>Medida<select></select></label>
+        </div>
+        <div class="rate"></div>
+      </section>
+    </template>
+    <aside role="status" aria-atomic="true">
+      <b></b><div><h2></h2><small></small></div>
+    </aside>
+  </main>
+</body>
+</html>
